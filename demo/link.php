@@ -1,6 +1,6 @@
 <?php
 // Links the repository as `demo/themes/docs`, so the demo site uses the theme under development,
-// and installs the FlexSearch component theme in `demo/themes/flexsearch`.
+// and installs the component themes (Dark mode toggle and FlexSearch) in `demo/themes/`.
 $themes = __DIR__ . DIRECTORY_SEPARATOR . 'themes';
 @mkdir($themes, 0777, true);
 $code = 0;
@@ -18,12 +18,14 @@ if (file_exists($link)) {
     echo $code === 0 ? "Linked $link -> $target\n" : "Unable to create $link\n";
 }
 
-$flexsearch = $themes . DIRECTORY_SEPARATOR . 'flexsearch';
-if (file_exists($flexsearch)) {
-    echo "Theme already installed: $flexsearch\n";
-} else {
-    passthru(sprintf('git clone --quiet --depth 1 https://github.com/Cecilapp/theme-flexsearch.git %s', escapeshellarg($flexsearch)), $cloneCode);
-    echo $cloneCode === 0 ? "Installed $flexsearch\n" : "Unable to install $flexsearch\n";
+foreach (['darkmodetoggle', 'flexsearch'] as $name) {
+    $theme = $themes . DIRECTORY_SEPARATOR . $name;
+    if (file_exists($theme)) {
+        echo "Theme already installed: $theme\n";
+        continue;
+    }
+    passthru(sprintf('git clone --quiet --depth 1 https://github.com/Cecilapp/theme-%s.git %s', $name, escapeshellarg($theme)), $cloneCode);
+    echo $cloneCode === 0 ? "Installed $theme\n" : "Unable to install $theme\n";
     $code = $code ?: $cloneCode;
 }
 
