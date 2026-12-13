@@ -15,7 +15,7 @@ _Docs_ is a documentation theme for [Cecil](https://cecil.app), designed to prov
 - Ready for content localization (l10n)
 - Templates internationalization (i18n)
 - Mobile friendly
-- Dark theme
+- Dark mode, with the [Dark mode toggle](https://github.com/Cecilapp/theme-darkmodetoggle) component theme
 - Blog posts templates, with tags, pagination and feed link
 - Documentation versions selector
 
@@ -27,14 +27,28 @@ composer require cecil/theme-docs
 
 > Or [download the latest archive](https://github.com/Cecilapp/theme-docs/releases/latest/) and uncompress its content in `themes/docs`.
 
+The [Dark mode toggle component theme](https://github.com/Cecilapp/theme-darkmodetoggle) is required: Composer
+installs it with the theme (otherwise, uncompress [its archive](https://github.com/Cecilapp/theme-darkmodetoggle/releases/latest/)
+in `themes/darkmodetoggle`).
+
 ## Usage
 
-Add `docs` in the `theme` section of the `config.yml`:
+Add `docs` and `darkmodetoggle` in the `theme` section of the `config.yml`:
 
 ```yaml
 theme:
   - docs
+  - darkmodetoggle
 ```
+
+The dark mode follows the system preference and remembers the visitor choice. See the
+[Dark mode toggle component theme](https://github.com/Cecilapp/theme-darkmodetoggle#configuration)
+for its options (e.g. `darkmodetoggle.storage_key`), its JavaScript API and its `colorschemechange` event.
+
+> [!NOTE]
+> The dark mode used to be built into the theme: the `darkmodetoggle` component theme must now be
+> added to the `theme` section. `partials/selector-theme-icon.html.twig` is kept as an alias of
+> `partials/darkmodetoggle.html.twig`.
 
 ### Configuration
 
@@ -116,6 +130,7 @@ composer require cecil/theme-docsearch
 ```yaml
 theme:
   - docs
+  - darkmodetoggle
   - docsearch
 docsearch:
   appId: <YOUR_APP_ID>
@@ -137,6 +152,7 @@ As an alternative to DocSearch (no external service), install the
 ```yaml
 theme:
   - docs
+  - darkmodetoggle
   - flexsearch
 ```
 
@@ -291,7 +307,7 @@ code, Mermaid diagrams, blog, FlexSearch, French translation), to test changes l
 [Cecil](https://cecil.app/download/):
 
 ```bash
-php demo/link.php # links the repository as `demo/themes/docs` and installs FlexSearch (once)
+php demo/link.php # links the repository as `demo/themes/docs` and installs Dark mode toggle and FlexSearch (once)
 cecil serve demo
 ```
 
