@@ -26,6 +26,7 @@ pwa:
 # `themes/docs` links to the root of this repository (see `link.php`)
 theme:
   - docs
+  - darkmodetoggle # dark mode (required, installed by `link.php`)
   - flexsearch # search (installed by `link.php`)
 flexsearch:
   sections:

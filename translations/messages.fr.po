@@ -1,181 +1,180 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2025-01-09 00:49+0100\n"
-"PO-Revision-Date: 2025-01-09 00:49+0100\n"
-"Last-Translator: Arnaud Ligny <arnaud@ligny.org>\n"
+"POT-Creation-Date: 2026-12-13 01:52+0100\n"
+"PO-Revision-Date: 2026-12-13 01:52+0100\n"
+"Last-Translator: Arnaud Ligny <arnaud@ligny.fr>\n"
 "Language-Team: \n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-Basepath: ../layouts\n"
 "X-Poedit-SearchPath-0: .\n"
 
-#: _default/page.html.twig:35 _default/page.html.twig:37
-msgid "%title% on GitHub"
-msgstr "%title% sur GitHub"
+#: _default/404.html.twig:11
+msgid "Page not found"
+msgstr "Page introuvable"
 
-#: _default/page.html.twig:75 docs/page.html.twig:61
-msgid "Back to top"
-msgstr "Retour en haut"
+#: _default/404.html.twig:12
+msgid ""
+"Looks like you've followed a broken link or entered a URL that doesn't exist "
+"on this site."
+msgstr ""
+"Il semble que vous ayez suivi un lien cassé ou saisi une URL qui n'existe "
+"pas sur ce site."
 
-#: _default/page.html.twig:94 partials/sidebar.html.twig:23
-msgid "Powered by %powered_by%"
-msgstr "Propulsé par %powered_by%"
+#: _default/404.html.twig:17
+msgid "Back to home page"
+msgstr "Retour à la page d'accueil"
 
-#: blog/page.html.twig:10
-msgid "%minutes% min of reading"
-msgstr "%minutes% min de lecture"
+#: _default/404.html.twig:23
+msgid "Search the site"
+msgstr "Rechercher sur le site"
 
-#: blog/page.html.twig:30
-msgid "Avatar of %name%"
-msgstr "Avatar de %name%"
+#: _default/page.html.twig:55
+msgid "Skip to content"
+msgstr "Aller au contenu"
 
-#: docs/page.html.twig:41 docs/page.html.twig:60
-msgid "On this page"
-msgstr "Sur cette page"
-
-#: partials/blocks/cta.html.twig:6
-msgid "Get started"
-msgstr "Mise en route"
-
-#: partials/blocks/features.html.twig:5
-msgid "Features"
-msgstr "Fonctionnalités"
-
-#: partials/github-edit.html.twig:2
-msgid "Improve this page"
-msgstr "Améliorer cette page"
-
-#: partials/github-edit.html.twig:6
-msgid "Edit this page"
-msgstr "Modifier cette page"
-
-#: partials/nav-prev-next.html.twig:6
-msgid "Previous"
-msgstr "Précédent"
-
-#: partials/nav-prev-next.html.twig:14
-msgid "Next"
-msgstr "Suivant"
-
-#: partials/selector-language.html.twig:4
-msgid "Language:"
-msgstr "Langue :"
-
-#: partials/selector-theme-icon.html.twig:1
-msgid "Dark theme"
-msgstr "Thème sombre"
-
-#: partials/selector-theme.html.twig:3
-msgid "Theme:"
-msgstr "Thème :"
-
-#: partials/selector-theme.html.twig:5
-msgid "System"
-msgstr "Système"
-
-#: partials/selector-theme.html.twig:6
-msgid "Dark"
-msgstr "Sombre"
-
-#: partials/selector-theme.html.twig:7
-msgid "Light"
-msgstr "Clair"
-
-#: partials/title.html.twig:4
+#: _default/page.html.twig:63
 msgid "Open menu"
 msgstr "Ouvrir le menu"
 
-#: partials/title.html.twig:7
-msgid "Close menu"
-msgstr "Fermer le menu"
+#: _default/page.html.twig:100 _default/page.html.twig:102
+msgid "%title% on GitHub"
+msgstr "%title% sur GitHub"
 
-#: partials/title.html.twig:12
+#: _default/page.html.twig:127 docs/page.html.twig:60
+msgid "Back to top"
+msgstr "Retour en haut"
+
+#: _default/page.html.twig:165
+msgid "Copy code"
+msgstr "Copier le code"
+
+#: _default/page.html.twig:166
+msgid "Copied!"
+msgstr "Copié !"
+
+#: _default/page.html.twig:192
+msgid "Footer"
+msgstr "Pied de page"
+
+#: _default/page.html.twig:204
+msgid "Powered by %powered_by%"
+msgstr "Propulsé par %powered_by%"
+
+#: _default/term.html.twig:8
+msgid "All tags"
+msgstr "Toutes les étiquettes"
+
+#: blog/list.html.twig:18
+msgid "Subscribe to the feed"
+msgstr "S'abonner au flux"
+
+#: blog/page.html.twig:11
+msgid "%minutes% min of reading"
+msgstr "%minutes% min de lecture"
+
+#: blog/page.html.twig:31
+msgid "Avatar of %name%"
+msgstr "Avatar de %name%"
+
+#: docs/page.html.twig:35 docs/page.html.twig:59
+msgid "On this page"
+msgstr "Sur cette page"
+
+#: docs/page.html.twig:107
+msgid "Permalink to this section"
+msgstr "Lien permanent vers cette section"
+
+#: partials/blocks/cta.html.twig:5
+msgid "Get started"
+msgstr "Mise en route"
+
+#: partials/blocks/features.html.twig:4
+msgid "Features"
+msgstr "Fonctionnalités"
+
+#: partials/breadcrumb.html.twig:3
+msgid "Breadcrumb"
+msgstr "Fil d'Ariane"
+
+#: partials/github-edit.html.twig:3
+msgid "Improve this page"
+msgstr "Améliorer cette page"
+
+#: partials/github-edit.html.twig:7
+msgid "Edit this page"
+msgstr "Modifier cette page"
+
+#: partials/last-updated.html.twig:5
+msgid "Last updated on"
+msgstr "Mis à jour le"
+
+#: partials/logo.html.twig:3
 msgid "Home page"
 msgstr "Page d'accueil"
 
-#: partials/title.html.twig:18 partials/title.html.twig:21
-#: partials/title.html.twig:27
+#: partials/logo.html.twig:9 partials/logo.html.twig:12
+#: partials/logo.html.twig:18
 msgid "Logo"
 msgstr "Logo"
+
+#: partials/nav-prev-next.html.twig:6 partials/paginator.html.twig:6
+msgid "Previous"
+msgstr "Précédent"
+
+#: partials/nav-prev-next.html.twig:14 partials/paginator.html.twig:12
+msgid "Next"
+msgstr "Suivant"
+
+#: partials/paginator.html.twig:4
+msgid "Pagination"
+msgstr "Pagination"
+
+#: partials/paginator.html.twig:10
+msgid "Page %current% of %count%"
+msgstr "Page %current% sur %count%"
+
+#: partials/selector-language.html.twig:6
+msgid "Language:"
+msgstr "Langue :"
+
+#: partials/selector-version.html.twig:6
+msgid "Version:"
+msgstr "Version :"
+
+#: partials/sidebar.html.twig:5
+msgid "Close menu"
+msgstr "Fermer le menu"
+
+#: partials/sidebar.html.twig:13
+msgid "Navigation"
+msgstr "Navigation"
+
+#: partials/tags.html.twig:4
+msgid "Tags"
+msgstr "Étiquettes"
+
+#~ msgid "Dark theme"
+#~ msgstr "Thème sombre"
+
+#~ msgid "Theme:"
+#~ msgstr "Thème :"
+
+#~ msgid "System"
+#~ msgstr "Système"
+
+#~ msgid "Dark"
+#~ msgstr "Sombre"
+
+#~ msgid "Light"
+#~ msgstr "Clair"
 
 #~ msgid "View on GitHub"
 #~ msgstr "Voir sur GitHub"
 
 #~ msgid "Auto"
 #~ msgstr "Auto"
-
-#: _default/page.html.twig
-msgid "Skip to content"
-msgstr "Aller au contenu"
-
-#: partials/breadcrumb.html.twig
-msgid "Breadcrumb"
-msgstr "Fil d'Ariane"
-
-#: partials/sidebar.html.twig
-msgid "Navigation"
-msgstr "Navigation"
-
-#: docs/page.html.twig
-msgid "Permalink to this section"
-msgstr "Lien permanent vers cette section"
-
-#: _default/page.html.twig
-msgid "Copy code"
-msgstr "Copier le code"
-
-#: _default/page.html.twig
-msgid "Copied!"
-msgstr "Copié !"
-
-#: partials/last-updated.html.twig
-msgid "Last updated on"
-msgstr "Mis à jour le"
-
-#: _default/404.html.twig
-msgid "Page not found"
-msgstr "Page introuvable"
-
-#: _default/404.html.twig
-msgid "Looks like you've followed a broken link or entered a URL that doesn't exist on this site."
-msgstr "Il semble que vous ayez suivi un lien cassé ou saisi une URL qui n'existe pas sur ce site."
-
-#: _default/404.html.twig
-msgid "Back to home page"
-msgstr "Retour à la page d'accueil"
-
-#: _default/404.html.twig
-msgid "Search the site"
-msgstr "Rechercher sur le site"
-
-#: _default/page.html.twig
-msgid "Footer"
-msgstr "Pied de page"
-
-#: partials/selector-version.html.twig
-msgid "Version:"
-msgstr "Version :"
-
-#: partials/tags.html.twig
-msgid "Tags"
-msgstr "Étiquettes"
-
-#: _default/term.html.twig
-msgid "All tags"
-msgstr "Toutes les étiquettes"
-
-#: partials/paginator.html.twig
-msgid "Pagination"
-msgstr "Pagination"
-
-#: partials/paginator.html.twig
-msgid "Page %current% of %count%"
-msgstr "Page %current% sur %count%"
-
-#: blog/list.html.twig
-msgid "Subscribe to the feed"
-msgstr "S'abonner au flux"

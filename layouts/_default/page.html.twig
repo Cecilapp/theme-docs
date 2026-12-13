@@ -3,15 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    {#- apply dark theme before first paint (avoids flash of light theme) ~#}
-    <script>{% apply minify_js ~%}
-      try {
-        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-          document.documentElement.classList.add('dark');
-          document.documentElement.dataset.theme = 'dark';
-        }
-      } catch (e) {}
-    {% endapply %}</script>
+    {#- Dark mode toggle component theme (https://github.com/Cecilapp/theme-darkmodetoggle): applies the color scheme before the first paint (avoids a flash) ~#}
+    {{ include('partials/darkmodetoggle-head.html.twig', {site}, with_context = false) }}
     {{- include('partials/metatags.html.twig') ~}}
     {%- set styles = ['https://cdnjs.cloudflare.com/ajax/libs/highlight.js/' ~ site.docs.highlightjs.version ~ '/styles/github-dark.min.css'] ~%}
     {#- DocSearch component theme (https://github.com/Cecilapp/theme-docsearch) ~#}
@@ -98,9 +91,9 @@
           {{- include('partials/flexsearch/trigger.html.twig') ~}}
         </div>
         {%- endif ~%}
-        {#- theme selector ~#}
-        <div class="navbar-item ml-4 py-2 pt-3.5">
-          {{- include('partials/selector-theme-icon.html.twig') ~}}
+        {#- dark mode toggle (flex container: the inline button isn't shifted by the line box) ~#}
+        <div class="navbar-item ml-4 py-2 flex items-center">
+          {{- include('partials/darkmodetoggle.html.twig') ~}}
         </div>
         {#- GitHub link ~#}
         {%- if site.docs.github.url|default ~%}

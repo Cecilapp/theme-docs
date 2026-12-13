@@ -5,7 +5,8 @@
   "keywords": ["Cecil", "theme", "documentation"],
   "license": "MIT",
   "require": {
-    "cecil/theme-installer": "^1.0||^2.0"
+    "cecil/theme-installer": "^1.0||^2.0",
+    "cecil/theme-darkmodetoggle": "^1.0"
   },
   "require-dev": {
     "aligny/tailwind-builder": "^1.2"
